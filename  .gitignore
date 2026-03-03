@@ -1,0 +1,19 @@
+# Maven
+/target/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Environment
+application-local.yml
